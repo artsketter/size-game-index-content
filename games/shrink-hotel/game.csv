@@ -1,6 +1,6 @@
 field,value
 title,Shrink Hotel
-original_title,
+original_title,縮小ホテル
 summary,RPG game with many varied scenarios and guest artists
 narrative,
 time_to_complete,
@@ -12,11 +12,11 @@ art_rating,3
 main_art_style,Illustration
 mechanic_rating,1
 mechanics_description,
-animation_rating,
+animation_rating,0
 size_focus,3
 game_links,https://mega.nz/folder/wmRXHSJT#34hcVY4a3o_7zlyVDP98Ag/folder/kzoX1ZRJ
 walkthrough,
-creator_link,
+creator_link,https://x.com/noplan4649
 forum_link,https://img1.aryion.com/forum/viewtopic.php?f=79&t=56785&sid=c4db03bca9b78c4ef0b390b23d09bbcc
 authors,ttt
 last_updated,2020-12-01
@@ -25,7 +25,8 @@ release_date,2019-09-08
 languages,Japanese
 filtered,yes
 contains_ai,no
-entry_last_updated,2026-10-03
+entry_last_updated,2026-11-30
 creation_time,2026-09-30
 thumbnails,thumb.webp|image.webp
 size_category,Miniguy
+interactions,Female/male
