@@ -9,9 +9,9 @@ interactions,Female/object
 development_status,Completed
 pricing_model,Free
 game_engine,Unity
-art_rating,3
-main_art_style,Illustration
-mechanic_rating,4
+art_rating,4
+main_art_style,Vector Graphics
+mechanic_rating,2
 mechanics_description,"Dodge giant feet by rolling around a barrel. The longer you survive, the more you can upgrade your character’s movement parameters after each run."
 animation_rating,3
 size_focus,3
@@ -26,6 +26,6 @@ release_date,2019-08-14
 languages,English
 filtered,no
 contains_ai,no
-entry_last_updated,2026-11-10
+entry_last_updated,2026-12-01
 creation_time,2026-09-30
 thumbnails,thumb.webp
