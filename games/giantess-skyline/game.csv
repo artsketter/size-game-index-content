@@ -4,7 +4,7 @@ original_title,巨娘：スカイライン
 summary,"AI-assisted city defense game with custom model imports, rendering options and sandbox editor."
 narrative,
 time_to_complete,<20 minutes
-tags,Sandbox|Destruction|Simulation|Strategy
+tags,Sandbox|Destruction|Simulation|Strategy|Slop
 development_status,Completed
 pricing_model,Free
 game_engine,Godot
@@ -26,7 +26,7 @@ release_date,2026-11-21
 languages,Japanese|Chinese|English|Korean
 filtered,no
 contains_ai,yes
-entry_last_updated,2026-11-24
+entry_last_updated,2027-01-01
 creation_time,2026-11-21
 thumbnails,thumb.webp|image.webp|image1.webp|image2.webp
 size_category,Giantess
