@@ -5,7 +5,7 @@ authors,dekakerochan / ケロちゃん
 summary,Vibe-coded survivors-like game
 narrative,
 size_category,Giantess|Giga
-tags,Destruction|Roguelike|Slop|Playable gts
+tags,Destruction|Roguelike|Slop|Playable gts|Browser Playable
 interactions,
 languages,Japanese|English|Chinese|Korean
 development_status,In Development
@@ -19,7 +19,7 @@ submitter,
 art_rating,1
 mechanic_rating,3
 animation_rating,2
-size_focus,
+size_focus,3
 mechanics_description,Stomp enemies to collect exp orbs to unlock and upgrade a variety of abilities. Boss enemies spawn at certain time increments which grows you to the next stage.
 game_links,https://kerochanlab.itch.io/dekagaki-survival
 creator_link,https://x.com/dekakerochan
