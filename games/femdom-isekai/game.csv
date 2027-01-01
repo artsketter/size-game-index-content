@@ -13,7 +13,7 @@ main_art_style,Illustration
 mechanic_rating,2
 mechanics_description,
 animation_rating,4
-size_focus,3
+size_focus,2
 game_links,https://kkpasa.fanbox.cc/
 walkthrough,
 creator_link,
@@ -25,7 +25,11 @@ FREE: v2.3.2 update bugfix"
 release_date,2023-03-22
 languages,English|Japanese
 filtered,no
-contains_ai,no
-entry_last_updated,2026-11-19
+contains_ai,yes
+entry_last_updated,2027-01-01
 creation_time,2026-09-30
 thumbnails,thumb.webp
+size_category,
+interactions,
+submitter,
+instructions,
